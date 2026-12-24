@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ForgeLab: Free Image Converter, Resizer and Compressor in Your Browser</title>
+<meta name="description" content="ForgeLab is a free toolbox that runs in your browser. Convert JPG, PNG and WebP, resize and compress images. Your files never leave your device. No signup.">
+<meta name="keywords" content="image converter, jpg to png, png to webp, webp to jpg, resize image, compress image, free online tools, no upload tools, forgelab">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#07080f">
+<link rel="canonical" href="https://forgelab1.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ForgeLab">
+<meta property="og:title" content="ForgeLab: Free Browser Tools. Your Files Never Leave Your Device">
+<meta property="og:description" content="Convert, resize and compress images right in your browser. Free, no signup, no upload.">
+<meta property="og:url" content="https://forgelab1.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 aria-hidden=%22true%22%3E%3Cdefs%3E%3ClinearGradient id=%22fg1%22 x1=%2210%22 y1=%226%22 x2=%2254%22 y2=%2258%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff3b0%22/%3E%3Cstop offset=%22.35%22 stop-color=%22%23f7c948%22/%3E%3Cstop offset=%22.7%22 stop-color=%22%23c98a14%22/%3E%3Cstop offset=%221%22 stop-color=%22%23ffe08a%22/%3E%3C/linearGradient%3E%3ClinearGradient id=%22fg2%22 x1=%2214%22 y1=%2210%22 x2=%2250%22 y2=%2254%22 gradientUnits=%22userSpaceOnUse%22%3E%3Cstop offset=%220%22 stop-color=%22%23b9780c%22/%3E%3Cstop offset=%221%22 stop-color=%22%23ffdf80%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22fg3%22 cx=%22.35%22 cy=%22.25%22 r=%22.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff9d6%22/%3E%3Cstop offset=%22.55%22 stop-color=%22%23f3bd3a%22/%3E%3Cstop offset=%221%22 stop-color=%22%23b87a10%22/%3E%3C/radialGradient%3E%3ClinearGradient id=%22fg4%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%23fff%22 stop-opacity=%22.75%22/%3E%3Cstop offset=%221%22 stop-color=%22%23fff%22 stop-opacity=%220%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22url%28%23fg1%29%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22none%22 stroke=%22%23fff6c8%22 stroke-opacity=%22.8%22 stroke-width=%221.2%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2225%22 fill=%22url%28%23fg3%29%22 stroke=%22url%28%23fg2%29%22 stroke-width=%222%22/%3E%3Ctext x=%2232%22 y=%2240.5%22 text-anchor=%22middle%22 font-family=%22Arial,sans-serif%22 font-weight=%22800%22 font-size=%2223%22 fill=%22%238a5a06%22 fill-opacity=%22.55%22 transform=%22translate%28.8 .9%29%22%3EFL%3C/text%3E%3Ctext x=%2232%22 y=%2240.5%22 text-anchor=%22middle%22 font-family=%22Arial,sans-serif%22 font-weight=%22800%22 font-size=%2223%22 fill=%22%23fff8dc%22%3EFL%3C/text%3E%3Cpath d=%22M11 27C13 14 24 7 36 8 44 9 50 13 53 19 44 15 34 15 25 20 18 24 13 28 11 27Z%22 fill=%22url%28%23fg4%29%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ForgeLab","url":"https://forgelab1.github.io/","applicationCategory":"MultimediaApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based image converter, resizer and compressor. Files are processed on your device and never uploaded."}</script>
+<link rel="stylesheet" href="assets/forge.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
+<symbol id="i-archive" viewBox="0 0 24 24"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+<symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v1M17 20h4M20 17v1"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><line x1="10.85" y1="12.15" x2="19" y2="4"/><line x1="18" y1="5" x2="21" y2="8"/><line x1="15" y1="8" x2="18" y2="11"/></symbol>
+<symbol id="i-min" viewBox="0 0 24 24"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></symbol>
+<symbol id="i-max" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+<symbol id="i-hash" viewBox="0 0 24 24"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></symbol>
+<symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+</defs>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#home" aria-label="ForgeLab home">
+      <span class="mark"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="cg1" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff3b0"/><stop offset=".35" stop-color="#f7c948"/><stop offset=".7" stop-color="#c98a14"/><stop offset="1" stop-color="#ffe08a"/></linearGradient><linearGradient id="cg2" x1="14" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#b9780c"/><stop offset="1" stop-color="#ffdf80"/></linearGradient><radialGradient id="cg3" cx=".35" cy=".25" r=".8"><stop offset="0" stop-color="#fff9d6"/><stop offset=".55" stop-color="#f3bd3a"/><stop offset="1" stop-color="#b87a10"/></radialGradient><linearGradient id="cg4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="url(#cg1)"/><circle cx="32" cy="32" r="30" fill="none" stroke="#fff6c8" stroke-opacity=".8" stroke-width="1.2"/><circle cx="32" cy="32" r="25" fill="url(#cg3)" stroke="url(#cg2)" stroke-width="2"/><text x="32" y="40.5" text-anchor="middle" font-family="Sora,Arial,sans-serif" font-weight="800" font-size="23" fill="#8a5a06" fill-opacity=".55" transform="translate(.8 .9)">FL</text><text x="32" y="40.5" text-anchor="middle" font-family="Sora,Arial,sans-serif" font-weight="800" font-size="23" fill="#fff8dc">FL</text><path d="M11 27C13 14 24 7 36 8 44 9 50 13 53 19 44 15 34 15 25 20 18 24 13 28 11 27Z" fill="url(#cg4)"/></svg></span>
+      <span><span class="f">Forge</span><span class="l">Lab</span></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#home" class="active">Convert</a>
+      <a href="#tools">Tools</a>
+      <a href="#formats">Formats</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#contact">Contact</a>
+      <a class="back" href="https://techacks404.github.io/404/" rel="noopener">Hacker404 &rarr;</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </div>
+</header>
+
+<nav class="dots" id="dots" aria-label="Sections">
+  <button data-t="home" class="on" aria-label="Convert"></button>
+  <button data-t="tools" aria-label="Tools"></button>
+  <button data-t="formats" aria-label="Formats"></button>
+  <button data-t="privacy" aria-label="Privacy"></button>
+  <button data-t="contact" aria-label="Contact"></button>
+</nav>
+
+<main>
+<!-- 1. HERO + CONVERTER -->
+<section class="snap in" id="home">
+  <div class="wrap center">
+    <div class="hero-grid">
+      <div class="hero-text">
+    <span class="eyebrow reveal"><svg class="i"><use href="#i-shield"/></svg> <b>Your files never leave your device</b></span>
+    <h1 class="reveal">Forge your files <span class="grad">in the browser.</span></h1>
+    <p class="sub reveal">10 free tools that run in your browser: images, PDF, JSON, QR, hashes, GST and more. No signup, no upload. Everything runs locally on your phone or computer.</p>
+    <div class="chips reveal">
+      <span class="chip"><svg class="i"><use href="#i-check"/></svg> 100% free</span>
+      <span class="chip"><svg class="i"><use href="#i-check"/></svg> No signup</span>
+      <span class="chip"><svg class="i"><use href="#i-check"/></svg> No upload</span>
+      <span class="chip"><svg class="i"><use href="#i-check"/></svg> Works offline after load</span>
+    </div>
+      </div>
+      <div class="hero-art reveal" aria-hidden="false">
+        <picture>
+          <source type="image/webp" srcset="assets/hero.webp">
+          <img src="assets/hero.gif" width="500" height="338" alt="Animated illustration of a person working on a laptop with a browser window" decoding="async" fetchpriority="high">
+        </picture>
+      </div>
+    </div>
+
+    <div class="app reveal" id="app">
+      <div class="tabs" role="tablist" aria-label="Image tool">
+        <button class="tab" role="tab" id="tab-convert" aria-selected="true" data-mode="convert"><svg class="i"><use href="#i-swap"/></svg> Convert</button>
+        <button class="tab" role="tab" id="tab-resize" aria-selected="false" data-mode="resize"><svg class="i"><use href="#i-max"/></svg> Resize</button>
+        <button class="tab" role="tab" id="tab-compress" aria-selected="false" data-mode="compress"><svg class="i"><use href="#i-min"/></svg> Compress</button>
+      </div>
+
+      <div class="flow">
+        <div class="tile from"><small>FROM</small><div class="big" id="fromFmt">ANY</div><span class="meta" style="font-size:12px;color:var(--muted)" id="fromHint">JPG, PNG, WebP, GIF, BMP</span></div>
+        <div class="swap"><svg class="i" style="width:22px;height:22px"><use href="#i-swap"/></svg></div>
+        <div class="tile to"><small>TO</small><div class="big" id="toFmt">PNG</div>
+          <div class="fmts" id="fmts" role="group" aria-label="Output format">
+            <button class="fmt" data-f="image/png" aria-pressed="true">PNG</button>
+            <button class="fmt" data-f="image/jpeg" aria-pressed="false">JPG</button>
+            <button class="fmt" data-f="image/webp" aria-pressed="false">WebP</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="opts" id="opts">
+        <div class="opt" id="qWrap"><label for="q">Quality: <b id="qv">85</b>%</label><input type="range" id="q" min="30" max="100" value="85"></div>
+        <div class="opt hide" id="rzMode"><label for="rz">Resize by</label>
+          <select id="rz"><option value="percent">Percentage</option><option value="width">Width (px)</option><option value="both">Width and height (px)</option></select></div>
+        <div class="opt hide" id="rzPct"><label for="pct">Scale: <b id="pctv">50</b>%</label><input type="range" id="pct" min="5" max="200" value="50"></div>
+        <div class="opt hide" id="rzW"><label for="w">Width (px)</label><input type="number" id="w" min="1" max="12000" placeholder="e.g. 1280" inputmode="numeric"></div>
+        <div class="opt hide" id="rzH"><label for="h">Height (px)</label><input type="number" id="h" min="1" max="12000" placeholder="auto" inputmode="numeric"></div>
+        <div class="opt hide" id="cmax"><label for="maxd">Longest side</label>
+          <select id="maxd"><option value="0">Keep original size</option><option value="2560">2560 px</option><option value="1920" selected>1920 px</option><option value="1280">1280 px</option><option value="800">800 px</option></select></div>
+      </div>
+
+      <div class="drop" id="drop">
+        <div class="ico"><svg class="i"><use href="#i-upload"/></svg></div>
+        <h3>Select your images</h3>
+        <p>or drop them here. You can also paste from the clipboard.</p>
+        <label class="btn main" for="file"><svg class="i"><use href="#i-image"/></svg> Select images</label>
+        <input type="file" id="file" accept="image/*" multiple hidden>
+      </div>
+
+      <div class="queue" id="queue" aria-live="polite"></div>
+      <div class="actions hide" id="actions">
+        <button class="btn green" id="go"><svg class="i"><use href="#i-zap"/></svg> <span id="goLabel">Convert</span></button>
+        <button class="btn ghost" id="dlAll" disabled><svg class="i"><use href="#i-download"/></svg> Download all</button>
+        <button class="btn ghost" id="clear">Clear</button>
+      </div>
+      <p class="note">Processed on your device with your browser. Nothing is sent to a server. Very large photos may be slow on older phones.</p>
+    </div>
+  </div>
+  <div class="scrollhint"><span>Swipe up for more tools</span><svg class="i"><use href="#i-down"/></svg></div>
+</section>
+
+<!-- 2. TOOLS -->
+<section class="snap" id="tools">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Toolbox</span>
+    <h2 class="reveal">One lab. <span class="grad">Many tools.</span></h2>
+    <p class="sub reveal">Ten tools are live now. Each one runs in your browser, so your files and text stay on your device.</p>
+    <div class="grid reveal">
+      <a class="card" href="tools/image-compressor-converter.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-image"/></svg></div><h3>Image Converter and Compressor</h3><p>PNG, JPG to WebP, resize and compress. Shows exact size saved.</p></a>
+      <a class="card" href="tools/pdf-tools.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-file"/></svg></div><h3>PDF Merge, Split and Images to PDF</h3><p>Join PDFs, split pages, turn photos into a PDF.</p></a>
+      <a class="card" href="tools/json-tools.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-code"/></svg></div><h3>JSON Formatter and Diff</h3><p>Format, validate with line numbers, minify and compare JSON.</p></a>
+      <a class="card" href="tools/encode-decode.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-swap"/></svg></div><h3>JWT, Base64 and URL Decoder</h3><p>Decode JWT tokens, encode Base64 and URL strings.</p></a>
+      <a class="card" href="tools/hash-generator.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-hash"/></svg></div><h3>Hash and Checksum Generator</h3><p>SHA-256, SHA-512, SHA-1 and MD5 for text and files.</p></a>
+      <a class="card" href="tools/regex-tester.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-scissors"/></svg></div><h3>Regex Tester</h3><p>Live matches, groups, replace preview and a cheat sheet.</p></a>
+      <a class="card" href="tools/generators.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-key"/></svg></div><h3>UUID, Password and API Key</h3><p>Random values made with your browser's secure generator.</p></a>
+      <a class="card" href="tools/qr-generator.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-qr"/></svg></div><h3>QR and Wi-Fi QR Generator</h3><p>QR codes for links, text and Wi-Fi. Download PNG or SVG.</p></a>
+      <a class="card" href="tools/india-calculators.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-zap"/></svg></div><h3>GST, EMI and Invoice</h3><p>India-focused calculators and a printable invoice maker.</p></a>
+      <a class="card" href="tools/meta-utm-builder.html"><span class="badge live">LIVE</span><div class="ci"><svg class="i"><use href="#i-max"/></svg></div><h3>Meta Tag and UTM Builder</h3><p>Meta, OpenGraph, Twitter tags and campaign links.</p></a>
+      <div class="card"><span class="badge soon">SOON</span><div class="ci"><svg class="i"><use href="#i-archive"/></svg></div><h3>ZIP and Unzip</h3><p>Create ZIP archives and extract files from them.</p></div>
+      <a class="card" href="mailto:forgelabhelpdesk@gmail.com?subject=Tool%20request"><span class="badge soon">YOU</span><div class="ci"><svg class="i"><use href="#i-mail"/></svg></div><h3>Request a tool</h3><p>Tell us what to build next. We read every email.</p></a>
+        </div>
+  </div>
+</section>
+
+<!-- 3. FORMAT CATALOG -->
+<section class="snap" id="formats">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Format catalog</span>
+    <h2 class="reveal">What you can <span class="grad">forge</span></h2>
+    <p class="sub reveal">A transparent list of what works today and what is coming. Green means live in your browser right now.</p>
+    <div class="cat reveal">
+      <div class="cgroup"><div class="hd"><div class="ci"><svg class="i"><use href="#i-image"/></svg></div><div><h3>Images</h3><div class="cnt">Live</div></div></div>
+        <div class="tags"><span class="tag on">JPG in/out</span><span class="tag on">PNG in/out</span><span class="tag on">WebP in/out</span><span class="tag on">Resize</span><span class="tag on">Compress</span></div></div>
+      <div class="cgroup"><div class="hd"><div class="ci"><svg class="i"><use href="#i-file"/></svg></div><div><h3>PDF and documents</h3><div class="cnt">Live</div></div></div>
+        <div class="tags"><span class="tag on">Merge PDF</span><span class="tag on">Split PDF</span><span class="tag on">Images to PDF</span><span class="tag on">Invoice to PDF (print)</span></div></div>
+      <div class="cgroup"><div class="hd"><div class="ci"><svg class="i"><use href="#i-archive"/></svg></div><div><h3>Archives</h3><div class="cnt">Coming soon</div></div></div>
+        <div class="tags"><span class="tag">ZIP create</span><span class="tag">ZIP extract</span></div></div>
+      <div class="cgroup"><div class="hd"><div class="ci"><svg class="i"><use href="#i-code"/></svg></div><div><h3>Text and data</h3><div class="cnt">Live</div></div></div>
+        <div class="tags"><span class="tag on">JSON format</span><span class="tag on">JSON diff</span><span class="tag on">Base64</span><span class="tag on">URL encode</span><span class="tag on">JWT decode</span><span class="tag on">Regex</span></div></div>
+      <div class="cgroup"><div class="hd"><div class="ci"><svg class="i"><use href="#i-key"/></svg></div><div><h3>Generators</h3><div class="cnt">Live</div></div></div>
+        <div class="tags"><span class="tag on">QR code</span><span class="tag on">Wi-Fi QR</span><span class="tag on">Password</span><span class="tag on">UUID</span><span class="tag on">API key</span><span class="tag on">SHA and MD5 hash</span></div></div>
+      <div class="cgroup"><div class="hd"><div class="ci"><svg class="i"><use href="#i-zap"/></svg></div><div><h3>India and web</h3><div class="cnt">Live</div></div></div>
+        <div class="tags"><span class="tag on">GST</span><span class="tag on">EMI</span><span class="tag on">Invoice</span><span class="tag on">Meta tags</span><span class="tag on">OpenGraph</span><span class="tag on">UTM links</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PRIVACY -->
+<section class="snap" id="privacy">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Data security</span>
+    <h2 class="reveal">Private by <span class="grad">design</span></h2>
+    <p class="sub reveal">ForgeLab has no upload server. Your images are opened, changed and saved by your own browser.</p>
+    <div class="trust reveal">
+      <div class="card"><div class="ci"><svg class="i"><use href="#i-cpu"/></svg></div><h3>Processed locally</h3><p>Every tool runs in your browser with built-in browser features. Your files and text never travel to our servers.</p></div>
+      <div class="card"><div class="ci"><svg class="i"><use href="#i-lock"/></svg></div><h3>No account, no storage</h3><p>No signup, no login. We do not keep your files. Closing the tab clears everything.</p></div>
+      <div class="card"><div class="ci"><svg class="i"><use href="#i-shield"/></svg></div><h3>Check it yourself</h3><p>Open your browser's network tab while converting. You will see no file upload.</p></div>
+      <div class="card"><div class="ci"><svg class="i"><use href="#i-zap"/></svg></div><h3>Honest note</h3><p>The site itself may use basic analytics or ads to stay free. They never receive your files.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. CONTACT -->
+<section class="snap" id="contact">
+  <div class="wrap center">
+    <span class="eyebrow reveal">Contact</span>
+    <h2 class="reveal">Need a tool? <span class="grad">Tell us.</span></h2>
+    <p class="sub reveal">Found a bug or want a new tool added to the lab? Send an email and we will read it.</p>
+    <div class="contact reveal">
+      <svg class="i" style="width:34px;height:34px;color:var(--green)"><use href="#i-mail"/></svg><br>
+      <a class="mail" href="mailto:forgelabhelpdesk@gmail.com?subject=ForgeLab%20feedback">forgelabhelpdesk@gmail.com</a>
+    </div>
+    <footer>
+      <span class="logo" style="font-size:18px"><span><span class="f">Forge</span><span class="l">Lab</span></span></span>
+      <nav aria-label="Footer"><a href="#home">Convert</a><a href="#tools">Tools</a><a href="#formats">Formats</a><a href="#privacy">Privacy</a><a href="https://techacks404.github.io/404/" rel="noopener">A Hacker404 project</a></nav>
+      <span>&copy; 2026 ForgeLab. Free for everyone.</span>
+    </footer>
+  </div>
+</section>
+</main>
+
+<script src="assets/forge.js"></script>
+<script src="assets/image-tool.js"></script>
+</body>
+</html>
